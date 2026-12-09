@@ -4,21 +4,46 @@
 // Objectif du projet : json
 // Date : 25.11.2026
 
+let tousLivres = [];
+
+fetch("librairie_du_lac_ventes_2026.json")
+    .then(function (response) {
+        return response.json();
+    })
+    .then(function (livres) {
+        tousLivres = livres;/////////erreur je crois c ici
+    });
+console.log(tousLivres);
 const graph1 = document.getElementById("graphique1");
 const graph2 = document.getElementById("graphique2");
+
+let venteParmois = [];
+venteParmois = tousLivres.reduce(function (acc, vente) {
+    if (acc[vente.mois] === undefined) {
+        acc[vente.mois] = "mois introuvable";
+    }
+    acc[vente.mois] = acc[vente.mois] + vente.montant;
+    return acc;
+}, {});
+
+console.table(venteParmois)
+let mois = [];
+
+// for (const element of venteParmois) {
+//     mois.push(Object.keys(element));
+// }
+
+
+// console.log(mois)
 
 new Chart(graph1, {
     type: "line"
     ,
     data: {
-        labels: ['Janvier', 'Février', 'Mars',
-            'Avril', 'Mai', 'Juin',
-            'Juillet', 'Août', 'Septembre',
-            'Octobre', 'Novembre', 'Décembre'],
+        labels: [],
         datasets: [{
-            label: "Ventes 1 en CHF",
-            data: [1800, 2900, 2400, 3700, 4500, 3900,
-                6200, 5800, 7100, 6500, 8900, 10500],
+            label: "Ventes par mois en fonction de type de livre",
+            data: [Object.values(venteParmois)],
         }],
     },
 });
