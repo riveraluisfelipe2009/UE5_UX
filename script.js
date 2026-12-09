@@ -6,6 +6,7 @@
 
 let tousLivres = [];
 let liste = document.getElementById('liste');
+let livres = document.getElementById('livres');
 let btnfiltre = document.getElementById('btn-recents');
 
 function afficherTab(livre) {
@@ -30,6 +31,12 @@ fetch("livres.json")
             afficherTab(livre);
         });
     });
+
+livres.addEventListener("click", function () {
+    tousLivres.forEach(livre => {
+        afficherTab(livre);
+    });
+})
 
 btnfiltre.addEventListener("click", function () {
     liste.innerHTML = "";
