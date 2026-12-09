@@ -33,6 +33,3 @@ fetch('films.json')
         });
         console.table(nomFilms);
     })
-    // .then(function (films) {
-    //     console.log(films);
-    // });

@@ -1,0 +1,10 @@
+[
+  {"id": 1, "date": "2026-09-05", "ville": "Genève", "temperature": 21, "pluie_mm": 4},
+  {"id": 2, "date": "2026-09-18", "ville": "Lausanne", "temperature": 19, "pluie_mm": 12},
+  {"id": 3, "date": "2026-10-02", "ville": "Sion", "temperature": 17, "pluie_mm": 2},
+  {"id": 4, "date": "2026-10-14", "ville": "Genève", "temperature": 14, "pluie_mm": 18},
+  {"id": 5, "date": "2026-10-27", "ville": "Lausanne", "temperature": 12, "pluie_mm": 9},
+  {"id": 6, "date": "2026-11-03", "ville": "Sion", "temperature": 8, "pluie_mm": 5},
+  {"id": 7, "date": "2026-11-12", "ville": "Genève", "temperature": 7, "pluie_mm": 11},
+  {"id": 8, "date": "2026-11-25", "ville": "Lausanne", "temperature": 5, "pluie_mm": 15}
+]
