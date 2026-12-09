@@ -4,34 +4,45 @@ html* {
     box-sizing: border-box;
 }
 
-main{
+main {
     display: flex;
     flex-direction: column;
     gap: hg;
 }
 
-h1{
+h1 {
     text-align: center;
 }
 
-h2{
+h2 {
     text-align: center;
 }
 
-footer{
+footer {
     display: flex;
     justify-content: center;
 }
 
-#liste{
+#liste {
     gap: 10px;
 }
 
-h3, h4{
+h3,
+h4 {
     text-align: center;
     margin-bottom: 60px;
 }
 
-button{
+button {
     width: 100%;
+}
+
+#zone1 {
+    width: 700px;
+    margin-left: 30%;
+}
+
+#zone2 {
+    width: 700px;
+    margin-left: 30%;
 }
