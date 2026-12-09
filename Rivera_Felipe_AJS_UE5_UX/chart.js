@@ -16,9 +16,9 @@ new Chart(graph1, {
             'Juillet', 'Août', 'Septembre',
             'Octobre', 'Novembre', 'Décembre'],
         datasets: [{
-            label: "Ventes 1 en CHF"
-            ,
-            data: [1800, 2900, 2400, 3700, 4500, 3900, 6200, 5800, 7100, 6500, 8900, 10500],
+            label: "Ventes 1 en CHF",
+            data: [1800, 2900, 2400, 3700, 4500, 3900,
+                6200, 5800, 7100, 6500, 8900, 10500],
         }],
     },
 });
@@ -32,9 +32,9 @@ new Chart(graph2, {
             'Juillet', 'Août', 'Septembre',
             'Octobre', 'Novembre', 'Décembre'],
         datasets: [{
-            label: "Ventes 2 en CHF"
-            ,
-            data: [4200, 3800, 5600, 4900, 6300, 7200, 5900, 8100, 7600, 9500, 8700, 11200],
+            label: "Ventes 2 en CHF",
+            data: [4200, 3800, 5600, 4900, 6300, 7200,
+                5900, 8100, 7600, 9500, 8700, 11200],
         }],
     },
 });
