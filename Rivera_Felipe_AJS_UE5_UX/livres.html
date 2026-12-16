@@ -10,19 +10,19 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
-    <main>
+<body class="container py-4">
+    <header class="text-center mb-4">
         <h1>Bibliothèque</h1>
         <h2>Livres</h2>
+    </header>
+    <main>
         <div id="liste" class="row">
 
         </div>
-        <div>
-            <button id="livres" class="btn btn-primary mb-4">Livres</button>
-            <button id="btn-recents" class="btn btn-primary mb-4">Romans</button>
+        <div id="boutons">
+            <button id="livres" class="theme-primary btn-solid btn-styled">Livres</button>
+            <button id="romans" class="theme-primary btn-solid btn-styled">Romans</button>
         </div>
-       
-
     </main>
     <footer>
         <ul class="nav nav-pills">
@@ -31,6 +31,9 @@
             </li>
             <li class="nav-item">
                 <a class="nav-link active" href="./livres.html">Livres</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./demande.html">Demande</a>
             </li>
         </ul>
     </footer>

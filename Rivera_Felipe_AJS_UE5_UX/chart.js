@@ -63,3 +63,4 @@ new Chart(graph2, {
         }],
     },
 });
+
