@@ -30,8 +30,9 @@
             <br>
 
             <label for="categorie" class="form-label">Categorie : </label>
-            <select class="form-control" id="categorie" name="categorie">
-                <option>Choisir une Categorie</option>
+            <select class="form-control" id="categorie" name="categorie" required>
+                <option value="">Choisir une Categorie</option>
+                <!-- <option value=""></option> -->
                 <option value="romans">Romans</option>
                 <option value="bd">BD</option>
                 <option value="jeunesse">Jeunesse</option>
@@ -42,14 +43,19 @@
             <br>
 
             <label for="budget" class="form-label mb-2">Budget (CHF) : </label>
-            <input class="form-control" type="number" min="1" name="budget" id="budget">
+            <input class="form-control" type="number" min="1" name="budget" id="budget" required>
             <p id="message budget"></p>
 
             <br>
 
             <button type="submit" class="theme-primary btn-solid btn-styled" name="envoyer" id="envoyer"
                 value="soumettre">Envoyer</button>
+                <p id="message succes"></p>
         </form>
+        
+        <div id="liste" class="row">
+
+        </div>
     </main>
     <footer>
         <ul class="nav nav-pills">
