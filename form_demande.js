@@ -4,6 +4,19 @@
 // Objectif du projet : js
 // Date : 16.12.2026
 
+function afficherTab(livre) {
+    // livre.forEach(element => {
+        const carte = document.createElement("div");
+        carte.className = "col-md-3 mb-3";
+        carte.innerHTML = `
+                <div class="card"><div class="card-body">
+                    <h5 class="card-title">${livre.titre}</h5>
+                    <p class="card-text">${livre.annee} · ${livre.categorie} . ${livre.budget}</p>
+                </div></div>`;
+        liste.appendChild(carte);
+    // });
+}
+
 const form = document.getElementById("monFormulaire");
 let erreurTitre = document.getElementById("message titre");
 let erreurAnnee = document.getElementById("message annee");
@@ -43,20 +56,13 @@ form.addEventListener("submit", function (event) {
     erreurBudget.textContent = "";
     messageSucces.textContent = "Votre demande a été envoyé avec succes";
     messageSucces.style.color = "green";
+
+    // Lire
+    const texte = localStorage.getItem("livreDemande");
+    const data = JSON.parse(texte);
+    // console.log(data.titreLivre);
+    afficherTab(data);
 });
 
-function afficherTab(livre) {
-    const carte = document.createElement("div");
-    carte.className = "col-md-3 mb-3";
-    carte.innerHTML = `
-                <div class="card"><div class="card-body">
-                    <h5 class="card-title">${livre.titre}</h5>
-                    <p class="card-text">${livre.annee} · ${livre.genre}</p>
-                </div></div>`;
-    liste.appendChild(carte);
-}
 
-// Lire
-const texte = localStorage.getItem("livreDemande");
-const data = JSON.parse(texte);
-console.log(data.titreLivre); // ""
+

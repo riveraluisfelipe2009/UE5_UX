@@ -21,10 +21,6 @@ fetch("librairie_du_lac_ventes_2026.json")
                 ventesMois.push(livre.mois);
                 ventesRomans.push(livre.montant);
             }
-
-            if (livre.categorie === "BD") {
-                ventesBD.push(livre.montant);
-            }
         }
 
         new Chart(document.getElementById('graphique1'),
@@ -36,10 +32,31 @@ fetch("librairie_du_lac_ventes_2026.json")
                     datasets: [{
                         label: 'Romans',
                         data: ventesRomans,
-                        borderColor: 'red',
+                        borderColor: 'blue',
                     }]
                 }
             });
+    });
+
+
+fetch("librairie_du_lac_ventes_2026.json")
+    .then(function (reponse) {
+        return reponse.json();
+    })
+    .then(function (ventes) {
+
+        let ventesMois = [];
+        let ventesRomans = [];
+        let ventesBD = [];
+
+        for (let i = 0; i < ventes.length; i++) {
+            let livre = ventes[i];
+
+            if (livre.categorie === "BD") {
+                ventesBD.push(livre.montant);
+                ventesMois.push(livre.mois);
+            }
+        }
 
         new Chart(document.getElementById("graphique2"),
             {
