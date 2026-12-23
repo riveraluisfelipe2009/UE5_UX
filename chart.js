@@ -36,27 +36,6 @@ fetch("librairie_du_lac_ventes_2026.json")
                     }]
                 }
             });
-    });
-
-
-fetch("librairie_du_lac_ventes_2026.json")
-    .then(function (reponse) {
-        return reponse.json();
-    })
-    .then(function (ventes) {
-
-        let ventesMois = [];
-        let ventesRomans = [];
-        let ventesBD = [];
-
-        for (let i = 0; i < ventes.length; i++) {
-            let livre = ventes[i];
-
-            if (livre.categorie === "BD") {
-                ventesBD.push(livre.montant);
-                ventesMois.push(livre.mois);
-            }
-        }
 
         new Chart(document.getElementById("graphique2"),
             {
@@ -71,5 +50,4 @@ fetch("librairie_du_lac_ventes_2026.json")
                     }]
                 }
             });
-
     });
